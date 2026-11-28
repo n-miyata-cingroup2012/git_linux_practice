@@ -1,0 +1,3 @@
+name: Miyata Naomi
+favorite_language: Java
+goal: GitHubでPRを作れるようになる
